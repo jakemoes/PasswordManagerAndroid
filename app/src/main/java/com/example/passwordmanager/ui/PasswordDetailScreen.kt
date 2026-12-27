@@ -59,7 +59,7 @@ fun PasswordDetailScreen(
                 .clickable(onClick = onBack)
         )
 
-        // Großer Titel (z. B. GitHub)
+        // Großer Titel
         Text(
             text = entry.title,
             fontSize = 32.sp,
@@ -70,7 +70,7 @@ fun PasswordDetailScreen(
 
         when (state) {
             is DetailUiState.KeyInvalidated -> {
-                // Zustand 6: Biometrie neu eingerichtet -> Schlüssel ungültig
+                // Biometrie neu eingerichtet -> Schlüssel ungültig
                 KeyInvalidatedSection(
                     onRecreate = onRecreate,
                     onDelete = onDelete
@@ -78,7 +78,7 @@ fun PasswordDetailScreen(
             }
 
             else -> {
-                // Zustände 3, 4, 5: Benutzername + Passwort-Card
+                // Benutzername + Passwort-Card
                 CredentialsCard(
                     username = entry.username,
                     password = (state as? DetailUiState.Unlocked)?.password,
@@ -190,7 +190,7 @@ private fun CanceledSection(
     message: String,
     onRetry: () -> Unit
 ) {
-    // Info-Card mit grauem Streifen links
+    // Info-Card mit grauem Streifen
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -247,7 +247,7 @@ private fun KeyInvalidatedSection(
     onRecreate: () -> Unit,
     onDelete: () -> Unit
 ) {
-    // Hellrote Fehler-Card mit rotem Streifen links
+    // Hellrote Fehler-Card mit rotem Streifen
     Row(
         modifier = Modifier
             .fillMaxWidth()

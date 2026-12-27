@@ -36,7 +36,7 @@ fun AddPasswordScreen(
             .navigationBarsPadding()
             .padding(horizontal = 16.dp)
     ) {
-        // "Abbrechen" oben links
+
         Text(
             text = "Abbrechen",
             color = VaultGreen,
@@ -46,7 +46,6 @@ fun AddPasswordScreen(
                 .clickable(onClick = onCancel)
         )
 
-        // Großer Titel
         Text(
             text = "Neuer Eintrag",
             fontSize = 32.sp,
@@ -77,7 +76,7 @@ fun AddPasswordScreen(
                     label = "Benutzername",
                     value = username,
                     onValueChange = { username = it },
-                    placeholder = "z. B. mhuber"
+                    placeholder = "Benutzername"
                 )
                 HorizontalDivider(
                     modifier = Modifier.padding(start = 16.dp),
@@ -94,7 +93,6 @@ fun AddPasswordScreen(
             }
         }
 
-        // Hinweistext (auf Android angepasst)
         Text(
             text = "Das Passwort wird im Android Keystore verschlüsselt und per Biometrie geschützt. Beim Speichern ist dein Fingerabdruck erforderlich.",
             color = VaultSubtleGray,
@@ -105,7 +103,6 @@ fun AddPasswordScreen(
 
         Spacer(modifier = Modifier.weight(1f))
 
-        // Grüner "Speichern"-Button unten
         Button(
             onClick = { onSave(title.trim(), username.trim(), password) },
             enabled = canSave,

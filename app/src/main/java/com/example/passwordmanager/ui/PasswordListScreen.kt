@@ -27,7 +27,7 @@ data class PasswordListItem(
     val username: String
 )
 
-// Farben passend zum Mockup
+// Farben
 val VaultBackground = Color(0xFFF2F2F7)
 val VaultGreen = Color(0xFF5A9A1C)
 val VaultSubtleGray = Color(0xFF8E8E93)
@@ -45,7 +45,7 @@ fun PasswordListScreen(
             .statusBarsPadding()
             .padding(horizontal = 16.dp)
     ) {
-        // Obere Leiste mit "+" rechts
+        // Obere Leiste mit "+"
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -83,7 +83,7 @@ fun PasswordListScreen(
                 )
             }
         } else {
-            // Gruppierte weiße Card wie im Mockup
+            // Gruppierte weiße Card
             Surface(
                 modifier = Modifier.fillMaxWidth(),
                 shape = RoundedCornerShape(14.dp),
