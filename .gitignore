@@ -1,0 +1,55 @@
+# --- Built application files ---
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# --- Files for the ART/Dalvik VM ---
+*.dex
+
+# --- Java / Kotlin class files ---
+*.class
+.kotlin/
+
+# --- Generated files ---
+bin/
+gen/
+out/
+release/
+
+# --- Gradle files ---
+.gradle/
+build/
+*/build/
+
+# --- Local configuration (SDK-Pfade etc.) ---
+local.properties
+
+# --- Android Studio & IntelliJ ---
+*.iml
+.idea/
+!/.idea/codeStyles/
+!/.idea/runConfigurations/
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# --- Proguard & Logs ---
+proguard/
+*.log
+
+# --- Signing Keys (Sicherheitshalber ignorieren) ---
+*.jks
+*.keystore
+
+# --- Google Services (falls sensible Keys enthalten) ---
+# google-services.json
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
